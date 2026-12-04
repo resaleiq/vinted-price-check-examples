@@ -1,0 +1,10 @@
+Price check: EUR 35 is within the typical asking range.
+Adidas Samba: BUY for resellers on Vinted (a sourcing verdict on resale margin, not a check that a given listing is genuine).
+Typical asking price: EUR 30 to EUR 38 (from 3,649 comparable listings).
+Pay at most EUR 21 when sourcing it.
+1,164 listings left the shelf in the last 7 days (watched departures: a sale, a delisting or a reservation).
+Confidence: MEDIUM. Observed prices are widely spread — treat the average as a range, not a point.
+Prices are Vinted asking prices in Spain, France, Germany, Italy and Portugal, not confirmed sale prices.
+Full result with sizes and comparable listings: https://resaleiq.dev/tools/vinted-price-checker?query=Adidas%20Samba&utm_source=mcp&utm_medium=assistant&utm_campaign=mcp_server
+Unlimited checks and deal alerts with a Resale IQ plan: https://resaleiq.dev/pricing?utm_source=mcp&utm_medium=assistant&utm_campaign=mcp_server&utm_content=check_vinted_item
+Source: Resale IQ (resaleiq.dev), https://resaleiq.dev/tools/vinted-price-checker?query=Adidas%20Samba&utm_source=mcp&utm_medium=assistant&utm_campaign=mcp_server, data as of 2026-12-04.

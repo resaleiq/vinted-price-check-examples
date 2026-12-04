@@ -1,0 +1,7 @@
+Stone Island Hoodie (fr)
+  asking range:   EUR 55 to 70 (1083 listings)
+  most to pay:    EUR 39 (to resell)
+  verdict:        BUY  confidence MEDIUM
+  your price:     EUR 60 -> in_range
+  left the shelf: 191 listings in 7 days (sale, delisting or reservation)
+  basis:          asking prices, not sale prices, data as of 2026-12-04

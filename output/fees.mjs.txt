@@ -1,0 +1,25 @@
+--- Vinted EU ---
+Vinted EU: a 40,00 € sale.
+- No selling fee for the seller.
+Total fees: 0,00 €. Payout: 40,00 €.
+Profit after item cost (12,00 €) and shipping you pay (0,00 €): 28,00 € (70% of the sale price).
+Break-even sale price: 12,00 €.
+Vinted charges the buyer, not the seller: the buyer pays 0,70 € + 5% of the item price on top, plus shipping.
+Fees read on 2026-10-21 from https://www.vinted.fr/help/342. Rates can differ by category, seller level or store plan; the calculator page lists the cases: https://resaleiq.dev/tools/fees/vinted-eu?utm_source=mcp&utm_medium=assistant&utm_campaign=mcp_server
+Unlimited checks and deal alerts with a Resale IQ plan: https://resaleiq.dev/pricing?utm_source=mcp&utm_medium=assistant&utm_campaign=mcp_server&utm_content=calculate_resale_fees
+Source: Resale IQ (resaleiq.dev), https://resaleiq.dev/tools/fees/vinted-eu?utm_source=mcp&utm_medium=assistant&utm_campaign=mcp_server, data as of 2026-10-21.
+
+--- Where you keep the most ---
+What a seller keeps from a 40,00 € sale, by platform (EUR, buyer pays shipping to the carrier, default category, no promoted listing):
+1. eBay DE: fees 0,00 €, payout 40,00 €, profit 28,00 € (fees read 2026-10-04)
+2. eBay FR: fees 0,00 €, payout 40,00 €, profit 28,00 € (fees read 2026-10-22)
+3. eBay IT: fees 0,00 €, payout 40,00 €, profit 28,00 € (fees read 2026-10-22)
+4. Kleinanzeigen: fees 0,00 €, payout 40,00 €, profit 28,00 € (fees read 2026-11-23)
+5. Vinted EU: fees 0,00 €, payout 40,00 €, profit 28,00 € (fees read 2026-10-21)
+6. Depop EU: fees 4,00 €, payout 36,00 €, profit 24,00 € (fees read 2026-10-04)
+7. eBay ES: fees 5,12 €, payout 34,88 €, profit 22,88 € (fees read 2026-10-22)
+Private sellers only: the figures for eBay DE, eBay FR, eBay IT, Kleinanzeigen are the private-seller schedule. Business sellers pay fees there that are not calculated here, so the order can differ for a business.
+Where the seller pays no fee (Vinted, Kleinanzeigen), the buyer pays the platform's fee on top of the price, which can lower the price buyers accept.
+All platforms compared at 20, 50 and 100 with sources: https://resaleiq.dev/data/resale-platform-fees-october-2026?utm_source=mcp&utm_medium=assistant&utm_campaign=mcp_server
+Unlimited checks and deal alerts with a Resale IQ plan: https://resaleiq.dev/pricing?utm_source=mcp&utm_medium=assistant&utm_campaign=mcp_server&utm_content=compare_resale_platforms
+Source: Resale IQ (resaleiq.dev), https://resaleiq.dev/data/resale-platform-fees-october-2026?utm_source=mcp&utm_medium=assistant&utm_campaign=mcp_server, data as of 2026-10-04.
