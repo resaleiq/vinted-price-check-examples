@@ -161,6 +161,3 @@ Beyond code, Resale IQ is a toolkit for resellers on Vinted, eBay, Depop, Poshma
 ## License
 
 Code: MIT. Figures returned by the server: cite "Resale IQ (resaleiq.dev)" with the `data_as_of` date.
-
----
-Explanation written with AI from the official source cited on this page.
